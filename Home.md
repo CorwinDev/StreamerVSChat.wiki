@@ -6,6 +6,7 @@ On this Wiki you can find info about how to setup the plugin, advanced setup tut
 ***
 # YouTube Setup
 1. First create a project in the [developer console](https://console.developers.google.com/) 
+
 Fill in ProjectName the name of streamervschat or the name you can easily remind
 
 ![image](https://user-images.githubusercontent.com/88144943/189118577-2c134854-337e-4c12-830f-94368552198b.png)
