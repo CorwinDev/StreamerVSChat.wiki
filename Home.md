@@ -4,6 +4,15 @@ On this Wiki you can find info about how to setup the plugin, advanced setup tut
 
 
 ***
-Menu: 
-- dfa
-- 
+
+
+# YouTube Setup
+***
+
+
+# Discord Setup
+***
+
+# Twitch Setup
+***
+
