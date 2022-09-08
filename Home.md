@@ -55,11 +55,48 @@ Fill in dQw4w9WgXcQ
 
 10. Restart server or reload plugin ( /streamervschat reload )
 ***
+
 # Discord Setup
+1. Go to [Discord developer portal](https://discord.com/developers/applications) and login
+
+2. Press the new application button
+
+![image](https://user-images.githubusercontent.com/88144943/189152278-582072dd-aad4-45b8-a791-5b1e78a4344f.png)
+
+
+3. Fill in the name of your bot (Example: streamervschat) 
+
+![image](https://user-images.githubusercontent.com/88144943/189152566-0d37513a-0ed5-4790-9ae2-3cb3b9be0dc0.png)
+
+
+4. Press create and then navigate to the bot tab
+
+5. Press add bot and press Yes do it!
+
+![image](https://user-images.githubusercontent.com/88144943/189153910-cd9dcc05-fc69-48c5-be65-8075b0ef2079.png)
+
+6. Enable the message intent.
+
+![image](https://user-images.githubusercontent.com/88144943/189154219-5ce982f2-49fc-4d6d-bb8e-1238f949d22a.png)
+
+
+7. Invite the bot to your server and fill in the bot token in the config
 
 ***
 
 # Twitch Setup
+
+1. Get chat token
+
+Navigate to [Twitchapps](https://twitchapps.com/tmi/) 
+
+2. Press next and login with your twitch account
+
+![image](https://user-images.githubusercontent.com/88144943/189156302-9c5de11b-7b6d-4413-a504-7e95af2f49e9.png)
+
+3. Copy the token and paste it in the config 
+
+![image](https://user-images.githubusercontent.com/88144943/189156768-9d5d1ba0-1d0a-46e4-a1e5-a5c64e910aef.png)
 
 ***
 
