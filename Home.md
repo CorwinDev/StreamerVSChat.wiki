@@ -52,6 +52,8 @@ Press it again
 Example: https://www.youtube.com/watch?v=dQw4w9WgXcQ
 
 Fill in dQw4w9WgXcQ
+
+10. Restart server or reload plugin ( /streamervschat reload )
 ***
 # Discord Setup
 
