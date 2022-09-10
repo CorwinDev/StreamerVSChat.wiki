@@ -101,3 +101,15 @@ Navigate to [Twitchapps](https://twitchapps.com/tmi/)
 
 ***
 
+# Custom commands setup
+
+We have ability to use custom commands so you can define whatever will be executed.
+
+You need to add it to the config in the following format
+```yaml
+commands:
+ - 'NameOfCommand':
+  command: 'CommandtoBeExecuted'
+ - 'Placeholder%player%WillBeReplacedWithPlayerName'
+  command: 'give %player% diamond 1'
+```
